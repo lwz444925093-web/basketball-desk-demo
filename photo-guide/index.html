@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="篮球技术台 Build 82 球员照片导入步骤及技术统计广播的真实界面对照。">
+  <meta name="color-scheme" content="light">
+  <title>球员照片导入｜篮球技术台</title>
+  <link rel="stylesheet" href="guide.css">
+  <script src="guide.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap bar"><a class="brand" href="../">篮球技术台</a><a href="../">返回双屏演示 ↗</a></div></header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <span class="version">BUILD 82 · 球员照片</span>
+      <h1 id="title">导入照片，大屏会怎么显示？</h1>
+      <p>从球员库导入，再用新开的比赛播放球员统计。下方画面由 Build 82 的原版 App 界面渲染，队伍、学号、统计和头像均为虚构示例。</p>
+    </section>
+    <section class="card" aria-labelledby="screen">
+      <div class="card-head">
+        <div><h2 id="screen">技术统计广播</h2><p>同一球员、同一组数据，只切换照片。</p></div>
+        <div class="switch" role="group" aria-label="切换截图">
+          <button type="button" data-screen="before" aria-pressed="false">未导入</button>
+          <button type="button" data-screen="after" aria-pressed="true">已导入</button>
+        </div>
+      </div>
+      <figure class="mainshot">
+        <a id="screen-full" href="screen-after.webp" target="_blank" rel="noopener" aria-label="在新标签页打开大屏截图">
+          <img id="screen-image" src="screen-after.webp" width="1280" height="720" alt="已导入：大屏左侧是示例球员的照片，右侧显示 17 分及其他统计">
+        </a>
+        <figcaption id="screen-caption" aria-live="polite">已导入：左侧显示球员照片，右侧仍是原来的技术统计。点击画面可放大。</figcaption>
+      </figure>
+      <noscript><p class="helper"><a href="screen-before.webp">查看未导入的实际画面</a></p></noscript>
+    </section>
+    <section class="steps" aria-labelledby="steps">
+      <h2 id="steps">在 App 里怎么做</h2>
+      <article class="card step">
+        <div class="step-copy"><span class="label">01</span><div><h3>进入「导入照片」</h3><p>在 Mac、iPhone 或 iPad 上，打开 <strong>数据管理 → 球员 → 导入照片</strong>。</p><p>在同一文件夹放 JPG、JPEG 或 PNG。把文件名改成球员库里完整的学号，例如 <code>DEMO0007.png</code>（虚构学号）。前导 0 不要删；不要把照片放在子文件夹。</p></div></div>
+        <a class="shot" href="app-import.webp" target="_blank" rel="noopener"><img src="app-import.webp" width="1280" height="720" loading="lazy" alt="真实 App 的数据管理球员页，右上方有导入照片按钮"></a>
+      </article>
+      <article class="card step">
+        <div class="step-copy"><span class="label">02</span><div><h3>核对匹配，再确认导入</h3><p>选择照片文件夹，检查「核对学号照片」里显示的球员。匹配正确后，按 <strong>确认导入</strong>。对不上学号、出现重复或文件无效时，该照片会跳过。</p></div></div>
+        <a class="shot" href="app-review.webp" target="_blank" rel="noopener"><img src="app-review.webp" width="1280" height="720" loading="lazy" alt="真实 App 的核对学号照片窗口，一个示例文件匹配成功，另一个无匹配"></a>
+      </article>
+      <article class="card finish">
+        <div class="step-copy"><span class="label">03</span><div><h3>开一场新比赛，预览大屏</h3><p>成功导入后，在新比赛的记分页打开 <strong>技术统计广播</strong>，选球员和统计范围，点 <strong>＋ 加入</strong>。在「更多展示操作」里点 <strong>本机预览</strong>；要播到已连接的大屏，点 <strong>播放队列</strong>。</p><p class="note">旧比赛不会自动换成新照片。Build 82 的批量导入入口只在 Mac、iPhone 和 iPad 上提供。</p></div></div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap foot">篮球技术台 · Build 82&nbsp; <a href="../">回到 GitHub Pages 演示首页</a></footer>
+</body>
+</html>
